@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+
+}
+div{
+    border-style: solid;
+}
+.general{
+    text-align: center;
+    padding-left: 20%;
+    padding-right: 20%;
+    padding-top: 20%;
+    padding-bottom: 20%;
+}
+.buscador{
+    width: 80%;
+    display: inline-block;
+}
+.categorias{
+    width: 17%;
+    display: inline-block;
+}
+.card{
+    display: inline-block;
+    width: 15%;
+}
+.banner{
+    width: 100%;
+}
+.contenedor{
+    padding: 10px;
+}
+.card{
+    padding: 10px;
+}
+.fila1, .fila2{
+    padding: 10px;
+}
+.card img{
+    width: 100%;
+}
